@@ -1,4 +1,4 @@
-package br.com.jefte.java_spring01;
+package br.com.jefte.java_spring01.Users;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
