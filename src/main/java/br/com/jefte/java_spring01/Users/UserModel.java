@@ -8,9 +8,13 @@ import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
+import lombok.AllArgsConstructor;
+import lombok.Data;
 
 @Entity //transforma uma classe em uma entidade do banco de dados
 @Table(name = "tb_register")
+@AllArgsConstructor //Lombok: criando um construtor com todos os arquimentos usando a dependência Lombok
+@Data //Lombok: cria todos os getter e setters usando o lombok
 public class UserModel {
     
     @Id
@@ -26,40 +30,7 @@ public class UserModel {
     private QuestsModel quests;
     //private List<QuestsModel> quests
     
-    public UserModel() {
-    }
-
-    public UserModel(String name, String emal, int age) {
-        this.name = name;
-        this.emal = emal;
-        this.age = age;
-    }
-
-
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public String getEmal() {
-        return emal;
-    }
-
-    public void setEmal(String emal) {
-        this.emal = emal;
-    }
-
-    public int getAge() {
-        return age;
-    }
-
-    public void setAge(int age) {
-        this.age = age;
-    }
-
+ 
     
 
 }
